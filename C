@@ -1,0 +1,137 @@
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; font-family:Arial; font-size:11px;">
+<caption><b>Appendix C.</b> Regional decomposition of total AOD and dust AOD trends (1980–2025), summarizing the spatial divergence. Values are derived from Mann–Kendall/Sen's slope (Section 3.1), Pettitt change-point analysis (Sections 3.3 and 3.5), and GLMM coefficients (Tables 2 and 4).</caption>
+<thead>
+<tr style="background:#d9e2f3;">
+  <th>Region</th>
+  <th>Total AOD trend (Sen's β, AOD yr⁻¹)</th>
+  <th>% significant cells (total AOD)</th>
+  <th>Pettitt change point (median year)</th>
+  <th>Post-change magnitude (total AOD)</th>
+  <th>Dust AOD trend</th>
+  <th>Dust share of total AOD change</th>
+  <th>Dominant driver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><b>Europe</b></td>
+  <td>Strong negative (≈ −0.0012)</td>
+  <td>~90% significant decrease</td>
+  <td>1996</td>
+  <td>−0.09 to −0.14 (e.g., Moldova −0.136)</td>
+  <td>Weak / non-significant (mean +7×10⁻⁵, only 17.8% significant)</td>
+  <td>Negligible (non-dust dominates)</td>
+  <td>Anthropogenic (SO₂ policy, post-Soviet deindustrialization)</td>
+</tr>
+<tr style="background:#f2f2f2;">
+  <td><b>North America (USA, Canada)</b></td>
+  <td>Negative</td>
+  <td>High significant decrease</td>
+  <td>1996</td>
+  <td>Negative (large)</td>
+  <td>Very small, mostly non-significant</td>
+  <td>Negligible</td>
+  <td>Anthropogenic (Clean Air Act, emission controls)</td>
+</tr>
+<tr>
+  <td><b>Russia / Kazakhstan</b></td>
+  <td>Negative (largest cell count)</td>
+  <td>High significant decrease</td>
+  <td>1996</td>
+  <td>Negative</td>
+  <td>Very small, non-significant</td>
+  <td>Negligible</td>
+  <td>Anthropogenic (post-Soviet industrial collapse)</td>
+</tr>
+<tr style="background:#f2f2f2;">
+  <td><b>South Asia (India, Bangladesh, Pakistan, Nepal)</b></td>
+  <td>Strong positive (right tail up to +0.010)</td>
+  <td>High significant increase</td>
+  <td>2001–2005</td>
+  <td>+0.08 to +0.14 (Bangladesh +0.142, India +0.135)</td>
+  <td>Significant increasing (top countries: Pakistan, India)</td>
+  <td>Major (dust + anthropogenic co-increase)</td>
+  <td>Mixed: industrial growth + dust</td>
+</tr>
+<tr>
+  <td><b>East Asia (China)</b></td>
+  <td>Positive</td>
+  <td>Significant increase</td>
+  <td>2001–2005</td>
+  <td>+0.102 (China)</td>
+  <td>No significant trend (mean −2.5×10⁻⁵, 12.5% significant)</td>
+  <td>Negligible (sulfate/carbon dominate)</td>
+  <td>Anthropogenic (industry, coal; post-2013 cleaning visible in 2020)</td>
+</tr>
+<tr style="background:#f2f2f2;">
+  <td><b>Middle East / Arabia / Persian Gulf</b></td>
+  <td>Mixed; Gulf states significant increase</td>
+  <td>Mixed</td>
+  <td>~1999–2001 (dust jump)</td>
+  <td>Positive in Gulf; negative in N. Africa</td>
+  <td>Significant increasing (Saudi Arabia, Yemen top)</td>
+  <td>Dominant (dust main contributor)</td>
+  <td>Natural (dust) + oil/industry</td>
+</tr>
+<tr>
+  <td><b>North Africa (Sahara, Sahel)</b></td>
+  <td>Mixed: N. Africa decreasing; Sahara small mixed</td>
+  <td>Mixed (only 38% significant in Sahara)</td>
+  <td>1999–2001</td>
+  <td>+0.024 to +0.036 (17–28% relative)</td>
+  <td>Significant increasing overall; strong <b>decrease</b> in W. Sahel (Senegal, Mali, Guinea)</td>
+  <td>Dominant in Sahara; dipole in Sahel</td>
+  <td>Natural (dust, wind, precipitation shift)</td>
+</tr>
+<tr style="background:#f2f2f2;">
+  <td><b>Sub-Saharan Africa (biomass burning)</b></td>
+  <td>Significant increase</td>
+  <td>High significant increase</td>
+  <td>1990s (diverse)</td>
+  <td>Positive</td>
+  <td>Increasing south of Sahel (Gulf of Guinea coast)</td>
+  <td>Partial (biomass burning + dust)</td>
+  <td>Mixed: deforestation, wildfires, agriculture</td>
+</tr>
+<tr>
+  <td><b>South America (Amazon)</b></td>
+  <td>Significant increase (Brazil, Colombia, Peru, Venezuela, Ecuador)</td>
+  <td>High significant increase</td>
+  <td>—</td>
+  <td>Positive</td>
+  <td>Weak secondary centers (Andes, Patagonia)</td>
+  <td>Minor</td>
+  <td>Anthropogenic (deforestation, wildfires)</td>
+</tr>
+<tr style="background:#f2f2f2;">
+  <td><b>Central Asia (Tarim, Taklamakan)</b></td>
+  <td>—</td>
+  <td>—</td>
+  <td>2005 (Tarim jump)</td>
+  <td>+0.059 (Tarim)</td>
+  <td>Strongest positive slopes (mean 8.5×10⁻⁴; 99th pct 1.2×10⁻³)</td>
+  <td>Dominant</td>
+  <td>Natural (desert dust)</td>
+</tr>
+<tr>
+  <td><b>Polar / High latitudes (Greenland, Antarctica)</b></td>
+  <td>Greenland significant decrease; Antarctica lowest AOD</td>
+  <td>Significant decrease (Greenland)</td>
+  <td>—</td>
+  <td>Negative (Greenland)</td>
+  <td>Very small slopes (4×10⁻⁵ above 60°N)</td>
+  <td>Negligible</td>
+  <td>Reduced mid-latitude transport</td>
+</tr>
+<tr style="background:#d9e2f3;">
+  <td><b>GLOBAL (GLMM)</b></td>
+  <td><b>−0.000487 yr⁻¹</b> (z = −35.32, p &lt; 0.001)</td>
+  <td>28% sig. decrease / 16% sig. increase (44% total significant)</td>
+  <td>1996 (main peak, 423 cells ≈ 37%)</td>
+  <td>—</td>
+  <td><b>+0.000118 yr⁻¹</b> (z = 42.63, p &lt; 0.001)</td>
+  <td>Dust share rose <b>14% → 21%</b> (1980→2025)</td>
+  <td><b>Divergence:</b> anthropogenic ↓ vs. natural dust ↑</td>
+</tr>
+</tbody>
+</table>
